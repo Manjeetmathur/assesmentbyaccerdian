@@ -1,0 +1,52 @@
+🚀 Assignment: Build Accredian Enterprise Page (Partial Clone)
+🎯 Objective
+Recreate Accredian Enterprise website using Next.js:
+Reference: https://enterprise.accredian.com/
+✅ Scope (What You Need to Build)
+1. Landing Page
+Landing page (all sections)
+Navigation menu & footer
+2. Functional Requirements
+Fully responsive (mobile + desktop)Clean and structured UI
+Reusable components
+Smooth navigation between sections
+3. Tech Requirements (Mandatory)
+Next.js (App Router preferred)
+Functional components + hooks
+Styling: Tailwind CSS or clean CSS
+API integration (mock or real)
+Deployment on Vercel
+🤖 AI Usage Requirement (Important)
+You are expected to use AI tools during development. Examples include:
+ChatGPT
+Claude
+GitHub Copilot
+Antigravity
+In your submission, clearly mention:
+Where AI helped you
+What you modified or improved manually
+📦 Submission Requirements
+Please submit the following:
+Live deployed link (Vercel)
+GitHub repository
+README file including:
+Setup instructions
+Approach taken
+AI usage explanation
+Improvements you would make with more time
+⏱️ Deadline
+48 hours from the time you receive this assignment
+🧠 Evaluation Criteria
+Execution & UI quality
+Code structure and readability
+Component reusability
+Thought process and improvements
+Effective use of AI tools
+⭐ Bonus (Optional)
+Add a lead capture form
+Store data via API (Next.js API routes or backend)
+⚠️ Notes
+Focus on clarity and structure over pixel-perfect design
+Do not copy templates directly
+We are evaluating your thinking and execution
+Please fill out the form below once you are doneSubmission Link: https://docs.google.com/forms/d/e/1FAIpQLSeC-GbWRJNCY5ja3nFV8a2G4ChP4Ar_7lMZSbLAtcKRP0oJ2Q/viewformWe review submissions on a rolling basis so that early submissions may get priority.
