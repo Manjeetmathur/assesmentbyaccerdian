@@ -71,7 +71,7 @@ export default function PartnershipsSection() {
             Our Proven <span className="text-[#2563EB]">Partnerships</span>
           </h2>
           <p className="mt-2 text-base sm:text-lg text-slate-600 font-medium">
-            Successful Collaborations With the <span className="text-[#2563EB]">Industry's Best</span>
+            Successful Collaborations With the <span className="text-[#2563EB]">Industry&apos;s Best</span>
           </p>
         </div>
 
